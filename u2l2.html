@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الدرس ٢ — تنسيق صفحات الويب (CSS) · تكنولوجيا تانية إعدادي</title>
+<meta name="description" content="شرح الدرس الثاني من الوحدة الثانية، كتاب الكمبيوتر وتكنولوجيا المعلومات والاتصالات، الصف الثاني إعدادي، الترم الأول ٢٠٢٦/٢٠٢٧: لغة CSS، فوائدها، بنيتها، وطرق إضافتها لصفحة HTML. ص ٥٩–٦٦.">
+<meta name="theme-color" content="#075A5C">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1"><link rel="stylesheet" href="tech.css?v=1"></head><body>
+<header class="appbar">
+ <a href="index.html">⌂ الرئيسية</a>
+ <div class="abtitle">الدرس ٢ — تنسيق صفحات الويب</div>
+ <a class="abback" href="u2.html">الوحدة ٢ →</a>
+</header>
+<div class="wrap">
+ <div class="hero">
+  <div class="kicker">الوحدة الثانية · تصميم وإنشاء مواقع الويب</div>
+  <div class="en2">Website Design and Creation</div>
+  <h1>الدرس الثاني: تنسيق صفحات الويب</h1>
+  <div class="en2">Web page Format</div>
+  <div class="chips"><span>شرح ص ٥٩–٦٤</span><span>أسئلة الكتاب ص ٦٥–٦٦</span><span>٢٠ سؤال صح وخطأ</span></div>
+ </div>
+ <div class="body lesson">
+  <div class="printrow"><button class="printbtn" onclick="window.print()">🖨️ طباعة / PDF</button></div>
+
+  <div class="lead">لحد دلوقتي إنت بتكتب HTML، وHTML بتوصف <b>محتوى</b> الصفحة. الدرس ده بيوريك اللغة اللي بتوصف <b>شكلها</b>: <b>CSS</b>. الكتاب بيحكي ليه احتجناها، وإيه فوائدها، وإزاي بنكتبها، وإزاي نربطها بصفحة HTML. الترتيب هنا زي الكتاب بالحرف، وأرقام الصفحات على كل جزء.</div>
+
+  <div class="sec"><h2><span class="n">١</span> الأهداف <span class="pg">ص ٥٩</span></h2>
+  <div class="goals"><ol>
+   <li>أناقش تنسيق صفحات الويب <span class="en" dir="ltr">CSS</span>.</li>
+   <li>أكتب البنية الأساسية لـ <span class="en" dir="ltr">CSS</span> بشكل صحيح.</li>
+   <li>أعيد فوائد لغة <span class="en" dir="ltr">CSS</span>.</li>
+  </ol></div>
+  <div class="note">وفي آخر الدرس بيقولك ترجع للأهداف دي وتعلّم لنفسك: <b>جيد</b> / <b>جيد جدًا</b> / <b>بحاجة إلى مجهود أكبر</b>.</div></div>
+
+  <div class="sec"><h2><span class="n">٢</span> لنتعلم: ليه ظهرت CSS أصلًا <span class="pg">ص ٥٩</span></h2>
+  <div class="key"><b>لغة CSS:</b> لغة تكويد تُستخدم لإنشاء صفحات الإنترنت الثابتة التي يتم عرضها باستخدام برامج مستعرضات الإنترنت.</div>
+  <div class="lead">الحكاية بتبدأ من HTML: اللغة دي <b>صُممت لوصف محتوى صفحة الويب</b>، مش لوصف شكلها. وبعدين اتضافت سمات زي الوسم <span class="en" dir="ltr">&lt;font&gt;</span> وسمات الألوان عشان تتحكم في الشكل، فبقى التطوير <b>مرهق وشاق ومكلف</b>.</div>
+  <div class="app">
+   <div class="h"><span>المشكلة والحل كما في الكتاب</span><span class="en">Problem → Solution</span></div>
+   <table>
+    <tr><th style="width:30%">المرحلة</th><th>اللي كان بيحصل</th></tr>
+    <tr><td><b>HTML لوحدها</b></td><td>صُممت لوصف محتوى صفحة الويب.</td></tr>
+    <tr><td><b>سمات الشكل</b></td><td>إضافة <span class="en" dir="ltr">&lt;font&gt;</span> وسمات الألوان جوّه الصفحة خلّت التطوير مرهقًا وشاقًا ومكلفًا.</td></tr>
+    <tr><td><b>الحل</b></td><td><b>W3C</b> أنشأ لغة <b>CSS</b> عشان تفصل التنسيق عن المحتوى.</td></tr>
+   </table>
+  </div>
+  <div class="note">يعني <b>HTML</b> بتحكي <b>إيه اللي في الصفحة</b>، و<b>CSS</b> بتحكي <b>إزاي تظهر</b>. الفصل ده هو أساس الدرس كله.</div></div>
+
+  <div class="sec"><h2><span class="n">٣</span> فوائد لغة CSS <span class="pg">ص ٦٠</span></h2>
+  <div class="lead">الكتاب بيعدّد الفوائد دي، وكل فايدة ليها سبب واضح:</div>
+  <div class="app">
+   <div class="h"><span>الفوائد السبعة</span><span class="en">Benefits of CSS</span></div>
+   <table>
+    <tr><th style="width:38%">الفايدة</th><th>معناها</th></tr>
+    <tr><td><b>توفير الوقت</b></td><td>تنسيق واحد بيخدم صفحات كتير، بدل ما تتكرر في كل صفحة.</td></tr>
+    <tr><td><b>سرعة التحميل</b></td><td>ملف التنسيق بيتحمّل مرة واحدة ويستخدمه المتصفح مع الصفحات المرتبطة بيه.</td></tr>
+    <tr><td><b>سهولة التعديل</b></td><td>تعدّل مظهر كل الصفحات من مكان واحد.</td></tr>
+    <tr><td><b>تحسين المظهر الجمالي</b></td><td>الصفحة تبقى أنظم وأجذب.</td></tr>
+    <tr><td><b>تحسين سهولة القراءة</b></td><td>الخطوط والألوان والمسافات تبقى مريحة للعين.</td></tr>
+    <tr><td><b>فصل التنسيق عن المحتوى</b></td><td>فصل التصميم والتنسيق عن محتوى صفحة الويب: المحتوى في HTML، والتنسيق في CSS.</td></tr>
+    <tr><td><b>صفحات متجاوبة <span class="en" dir="ltr">(Responsive)</span></b></td><td>بناء صفحات متجاوبة ومناسبة لأحجام الشاشات المختلفة.</td></tr>
+   </table>
+  </div></div>
+
+  <div class="sec"><h2><span class="n">٤</span> البنية الأساسية لكود CSS <span class="pg">ص ٦٠–٦١</span></h2>
+  <div class="key"><b>البنية:</b> <span class="en" dir="ltr">Selector { Property: Value };</span> — <b>المحدد</b> بعدين <b>الخاصية</b> بعدين <b>القيمة</b>.</div>
+  <div class="app">
+   <div class="h"><span>الأجزاء التلاتة</span><span class="en">Selector · Property · Value</span></div>
+   <table>
+    <tr><th style="width:32%">الجزء</th><th>وظيفته</th></tr>
+    <tr><td><b>المحدد <span class="en" dir="ltr">(Selector)</span></b></td><td>العنصر اللي التنسيق هيتطبق عليه.</td></tr>
+    <tr><td><b>الخاصية <span class="en" dir="ltr">(Property)</span></b></td><td>الحاجة اللي بتتنسّق، زي اللون أو حجم الخط.</td></tr>
+    <tr><td><b>القيمة <span class="en" dir="ltr">(Value)</span></b></td><td>القيمة اللي بتتحط للخاصية.</td></tr>
+   </table>
+  </div>
+  <div class="note">خد بالك: <b>الخاصية</b> هي «اللون» و«الحجم»، مش المحدد. المحدد بيقول <b>مين</b> العنصر، والخاصية بتقول <b>إيه</b> اللي هيتغيّر فيه.</div></div>
+
+  <div class="sec"><h2><span class="n">٥</span> إضافة CSS لكود HTML: تلات طرق <span class="pg">ص ٦١</span></h2>
+  <div class="app">
+   <div class="h"><span>الطرق التلاتة</span><span class="en">Inline · Internal · External</span></div>
+   <table>
+    <tr><th style="width:34%">الطريقة</th><th>فين بتتكتب</th></tr>
+    <tr><td><b>مضمنة <span class="en" dir="ltr">(Inline)</span></b></td><td>على العنصر نفسه مباشرة.</td></tr>
+    <tr><td><b>داخلية <span class="en" dir="ltr">(Internal)</span></b></td><td>جوّه صفحة واحدة، فتنسّق الصفحة دي بس.</td></tr>
+    <tr><td><b>خارجية <span class="en" dir="ltr">(External)</span></b></td><td>في ملف منفصل، و<b>دي الأفضل للمواقع الكبيرة</b>.</td></tr>
+   </table>
+  </div>
+  <div class="note"><b>ليه الخارجية الأفضل للمواقع الكبيرة؟</b> لأن ملف واحد بيخدم كل الصفحات: توفير وقت، وسرعة تحميل، وسهولة تعديل. وفي نفس الوقت، <b>Inline</b> بتتطبق على العنصر نفسه بس، و<b>Internal</b> على الصفحة اللي فيها الكود بس.</div></div>
+
+  <div class="sec"><h2><span class="n">٦</span> كتابة ملف CSS خارجي وربطه بالصفحة <span class="pg">ص ٦١–٦٢</span></h2>
+  <div class="lead">الكتاب بيقول إن ملف CSS الخارجي:</div>
+  <div class="key">بيتكتب في ملف بامتداد <span class="en" dir="ltr">".CSS"</span>، وبيتربط بصفحة HTML بوسم <span class="en" dir="ltr">&lt;link&gt;</span> جوّه <span class="en" dir="ltr">&lt;head&gt;</span>، و<b>مايحتويش على أي وسم HTML</b>.</div>
+  <div class="app">
+   <div class="h"><span>الصيغة اللي بتربط الملف</span><span class="en">link</span></div>
+   <div dir="ltr" style="text-align:left;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:2;background:#F8FAFA;border-radius:10px;padding:10px;unicode-bidi:isolate">&lt;link href="fileName.css" rel="stylesheet"&gt;</div>
+   <div class="m">الخاصية <b>rel</b> هي اللي بتقول للمتصفح إن الملف ده <b>ورقة تنسيق</b> <span class="en" dir="ltr">(stylesheet)</span>.</div>
+  </div>
+  <div class="app">
+   <div class="h"><span>مثال الكتاب: ملف <span class="en" dir="ltr">mystyle.css</span></span><span class="en">CSS file</span></div>
+   <div dir="ltr" style="text-align:left;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:2;background:#F8FAFA;border-radius:10px;padding:10px;unicode-bidi:isolate">body {background-color: lightblue;}<br>h1 {color: brown; font-size: 24px;}</div>
+   <div class="m">صفحة HTML بتستدعي الملف ده بوسم <b>&lt;link&gt;</b> جوّه <b>&lt;head&gt;</b>.</div>
+  </div></div>
+
+  <div class="sec"><h2><span class="n">٧</span> نتيجة المثال <span class="pg">ص ٦٣</span></h2>
+  <div class="lead">النتيجة اللي الكتاب بيوريها: صفحة <b>خلفيتها زرقاء فاتحة</b>، والعنوان <b>بني ومقاسه ٢٤ بكسل</b> — يعني كودين قصيرين في ملف واحد غيّروا شكل الصفحة كلها.</div>
+  <div class="note"><b>ملاحظة الكتاب ص ٦٤:</b> إزاي نعمل ده بأقل قدر من كتابة الكود؟ بكتابة كود التنسيق <b>مرة واحدة</b> في ملف CSS، وكل الصفحات المرتبطة بيه بتتأثر بيه.</div></div>
+
+  <div class="sec"><h2><span class="n">٨</span> نشاط الكتاب <span class="pg">ص ٦٣</span></h2>
+  <div class="acts">إنشاء صفحتي «بيانات المدرسة» و«بيانات الطالب» بتنسيق موحّد. <span>نشاط · ص ٦٣</span></div>
+  <div class="note">النشاط ده هو نفسه اللي هيتحوّل لمشروع كامل في الدرس الجاي.</div></div>
+
+  <div class="sec"><h2><span class="n">٩</span> تمارين الدرس <span class="pg">ص ٦٥–٦٦</span></h2>
+  <div class="ex">الكتاب فيه على الدرس ده <b>٢٠ سؤال صواب وخطأ</b> (ص ٦٥–٦٦) — تدريب واحد بس، بس طويل. الـ ٢٠ سؤال موجودين في بنك الأسئلة بنفس صياغة الكتاب وبتصحيح فوري ورقم صفحة مع كل إجابة.</div></div>
+
+  <div class="nav">
+   <a href="u2l1.html">← الدرس ١</a>
+   <a class="on" href="u2.html">الوحدة ٢</a>
+   <a href="u2l3.html">الدرس التالي · ٣ →</a>
+  </div>
+  <div class="foot">كل الكلام والمصطلحات من كتاب الوزارة: الكمبيوتر وتكنولوجيا المعلومات والاتصالات — الصف الثاني الإعدادي، الفصل الدراسي الأول ٢٠٢٦/٢٠٢٧، ص ٥٩–٦٦. الشرح بالمصري من عندنا.</div>
+ </div>
+</div></body></html>

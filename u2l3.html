@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الدرس ٣ — مشروعي الرقمي لمدرستي · تكنولوجيا تانية إعدادي</title>
+<meta name="description" content="شرح الدرس الثالث من الوحدة الثانية، كتاب الكمبيوتر وتكنولوجيا المعلومات والاتصالات، الصف الثاني إعدادي، الترم الأول ٢٠٢٦/٢٠٢٧: مشروع صفحتي المدرسة والطالب بكود HTML وملف CSS واحد. ص ٦٨–٧٧.">
+<meta name="theme-color" content="#075A5C">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1"><link rel="stylesheet" href="tech.css?v=1"></head><body>
+<header class="appbar">
+ <a href="index.html">⌂ الرئيسية</a>
+ <div class="abtitle">الدرس ٣ — مشروعي الرقمي لمدرستي</div>
+ <a class="abback" href="u2.html">الوحدة ٢ →</a>
+</header>
+<div class="wrap">
+ <div class="hero">
+  <div class="kicker">الوحدة الثانية · تصميم وإنشاء مواقع الويب</div>
+  <div class="en2">Website Design and Creation</div>
+  <h1>الدرس الثالث: مشروعي الرقمي لمدرستي</h1>
+  <div class="en2">My Digital Project for My School</div>
+  <div class="chips"><span>شرح ص ٦٨–٧٧</span><span>٣ ملفات</span><span>مفيش أسئلة مطبوعة</span></div>
+ </div>
+ <div class="body lesson">
+  <div class="printrow"><button class="printbtn" onclick="window.print()">🖨️ طباعة / PDF</button></div>
+
+  <div class="lead">الدرس ده مش درس نظري، ده <b>مشروع</b>. هتعمل صفحتين لموقع مدرستك — صفحة بيانات المدرسة وصفحة بيانات الطالب — بكود <b>HTML</b>، وتنسّقهم الاتنين بملف <b>CSS</b> واحد. الكتاب بيمشي خطوة خطوة: الملفات، بعدين كود كل صفحة، بعدين كود التنسيق وشرحه.</div>
+
+  <div class="sec"><h2><span class="n">١</span> الأهداف <span class="pg">ص ٦٨</span></h2>
+  <div class="goals"><ol>
+   <li>أشرح فكرة عمل مشروعي الرقمي باستخدام لغة الترميز <span class="en" dir="ltr">HTML</span>.</li>
+   <li>أكتب أكواد مشروعي بشكل صحيح.</li>
+   <li>أصمم صفحة مدرستي بطريقة جذابة.</li>
+  </ol></div>
+  <div class="note">الكتاب بيسألك قبل ما تبدأ: <b>«كيف يمكن تصميم موقع إلكتروني بطريقة جذابة؟»</b> — والإجابة هتتكوّن معاك وإنت بتنفّذ المشروع.</div>
+  <div class="note">وفي آخر الدرس بيقولك ترجع للأهداف دي وتعلّم لنفسك: <b>جيد</b> / <b>جيد جدًا</b> / <b>بحاجة إلى مجهود أكبر</b>.</div></div>
+
+  <div class="sec"><h2><span class="n">٢</span> لنتعلم <span class="pg">ص ٦٨</span></h2>
+  <div class="lead">الكتاب بيقول: <b>كتابة كود HTML اللازم لتصميم صفحتي الويب، وكتابة كود CSS اللازم لتنسيقهما</b>. يعني الدرس ده بيجمع اللي اتعلمته في الدرسين اللي فاتوا في مشروع واحد.</div></div>
+
+  <div class="sec"><h2><span class="n">٣</span> أولًا: تجهيز مجلد به الملفات اللازمة <span class="pg">ص ٦٨</span></h2>
+  <div class="ex"><span class="lab">نشاط الكتاب</span> قم بإنشاء مجلد باسم <b>project</b>، وداخله — مستخدمًا أحد محررات النصوص — قم بإنشاء الملفات اللازمة لتنفيذ المشروع.</div>
+  <table>
+   <tr><th style="width:26%">الملف</th><th style="width:20%">نوعه</th><th>وظيفته</th></tr>
+   <tr><td><b>School.htm</b></td><td>HTML</td><td>يخزن به كود html الخاص بصفحة بيانات المدرسة</td></tr>
+   <tr><td><b>Student.htm</b></td><td>HTML</td><td>يخزن به كود html الخاص بصفحة بيانات الطالب</td></tr>
+   <tr><td><b>Style.css</b></td><td>CSS</td><td>يخزن به كود CSS المستخدم لتنسيق الصفحتين</td></tr>
+  </table>
+  <div class="note"><b>لاحظ:</b> تلات ملفات بس — صفحتين HTML وملف تنسيق واحد. الملف الواحد للتنسيق هو اللي بيخلي شكل الصفحتين موحّد، وده اللي اتعلمناه في الدرس اللي فات عن فوائد CSS.</div></div>
+
+  <div class="sec"><h2><span class="n">٤</span> ثانيًا: كود صفحة بيانات المدرسة <span class="pg">ص ٦٩</span></h2>
+  <div class="lead">الكود بيبدأ بوسم <b>&lt;html&gt;</b>، وجوّه <b>&lt;head&gt;</b> فيه عنوان الصفحة <b>&lt;title&gt;</b> وربط ملف التنسيق بوسم <b>&lt;link&gt;</b>، وبعدين <b>&lt;body&gt;</b> اللي فيه المحتوى اللي بيتعرض.</div>
+  <div class="app">
+   <div class="h"><span>وسوم الصفحة ووظيفة كل وسم</span><span class="en">school.htm tags</span></div>
+   <table>
+    <tr><th style="width:40%">الوسم</th><th>وظيفته</th></tr>
+    <tr><td><b>&lt;html&gt;</b></td><td>يحيط بكود الصفحة كلها.</td></tr>
+    <tr><td><b>&lt;head&gt;</b></td><td>فيه بيانات الصفحة اللي مش بتتعرض للمستخدم.</td></tr>
+    <tr><td><b>&lt;title&gt;</b></td><td>عنوان الصفحة.</td></tr>
+    <tr><td><b>&lt;link&gt;</b></td><td>يربط ملف <span class="en" dir="ltr">Style.css</span> بالصفحة.</td></tr>
+    <tr><td><b>&lt;body&gt;</b></td><td>المحتوى الظاهر في الصفحة.</td></tr>
+    <tr><td><b>&lt;div class="container"&gt;</b></td><td>حاوية بتضم محتوى الصفحة، وليها تنسيق في ملف CSS.</td></tr>
+    <tr><td><b>&lt;header&gt;</b></td><td>رأس الصفحة.</td></tr>
+    <tr><td><b>&lt;h1&gt;</b></td><td>العنوان الرئيسي في الرأس.</td></tr>
+    <tr><td><b>&lt;section&gt;</b></td><td>قسم من أقسام الصفحة — في الكود قسمين: <b>معلومات أساسية</b> و<b>أنشطة المدرسة</b>.</td></tr>
+    <tr><td><b>&lt;h2&gt;</b></td><td>عنوان القسم.</td></tr>
+    <tr><td><b>&lt;img&gt;</b></td><td>صورة المدرسة <span class="en" dir="ltr">sc.jpg</span>.</td></tr>
+    <tr><td><b>&lt;br&gt;</b></td><td>سطر جديد.</td></tr>
+    <tr><td><b>&lt;footer&gt;</b></td><td>تذييل الصفحة، وفيه <b>&lt;p&gt; © 2025 بيانات المدرسة&lt;/p&gt;</b>.</td></tr>
+    <tr><td><b>&amp;copy;</b></td><td>رمز حقوق النشر © في التذييل.</td></tr>
+   </table>
+  </div>
+  <div class="note"><b>قاعدة مهمة:</b> كل وسم بيتفتح لازم يتقفل. الوسم اللي بيتفتح ويتقفل في سطر واحد بيتقفل جوّه نفسه، زي <b>&lt;br&gt;</b> و<b>&lt;img&gt;</b>.</div></div>
+
+  <div class="sec"><h2><span class="n">٥</span> ثالثًا: كود صفحة بيانات الطالب <span class="pg">ص ٧٢–٧٤</span></h2>
+  <div class="lead">صفحة <b>Student.htm</b> بتتبع نفس بنية صفحة المدرسة: نفس الوسوم ونفس تقسيم الأقسام، والمحتوى بس هو اللي بيتغير — بيانات الطالب بدل بيانات المدرسة.</div>
+  <div class="note"><b>وهنا بيبان المشروع:</b> الصفحتين بيتنسّقوا بنفس ملف <b>Style.css</b>، فتعديل واحد في الملف بيغيّر شكل الصفحتين مع بعض — من غير ما تكرر كود التنسيق في كل صفحة.</div>
+  <div class="ex"><span class="lab">نشاط الكتاب ص ٧٤</span> أكمل كود html التالي.</div>
+  <div class="note">النشاط ده مفتوح (إكمال كود)، ومش بيتحوّل لسؤال في البنك — البنك فيه أسئلة إجابتها من نص الكتاب بس.</div></div>
+
+  <div class="sec"><h2><span class="n">٦</span> رابعًا: كود CSS الخاص بالصفحتين <span class="pg">ص ٧٥–٧٧</span></h2>
+  <div class="app">
+   <div class="h"><span>كود ملف <span class="en" dir="ltr">Style.css</span></span><span class="en">CSS</span></div>
+   <div dir="ltr" style="text-align:left;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:2.1;background:#F8FAFA;border-radius:10px;padding:10px;unicode-bidi:isolate">body {text-align: center; font-weight: bold;}<br>.container {width: 80%; margin: auto; background-color: lightcyan;}<br>header {padding: 10px; color: white; background-color: darkblue;}<br>section {padding: 15px;}<br>h2 {padding-bottom: 10px; color: blue; border-bottom: 5px solid blue;}<br>footer {padding: 5px 0; color: white; background-color: black;}</div>
+  </div>
+  <div class="app">
+   <div class="h"><span>شرح الخصائص زي ما الكتاب شرحها</span><span class="en">Properties</span></div>
+   <table>
+    <tr><th style="width:34%">المحدد والخاصية</th><th>بتعمل إيه</th></tr>
+    <tr><td><b>body</b> · <span class="en" dir="ltr">text-align: center</span></td><td>بتخلي النص في منتصف الصفحة.</td></tr>
+    <tr><td><b>body</b> · <span class="en" dir="ltr">font-weight: bold</span></td><td>بتخلي الخط عريضًا.</td></tr>
+    <tr><td><b>.container</b> · <span class="en" dir="ltr">width: 80%</span></td><td>بتخلي عرض الحاوية ٨٠٪ من عرض الصفحة.</td></tr>
+    <tr><td><b>.container</b> · <span class="en" dir="ltr">margin: auto</span></td><td>بتوسّط الحاوية في منتصف الصفحة.</td></tr>
+    <tr><td><b>.container</b> · <span class="en" dir="ltr">background-color: lightcyan</span></td><td>خلفية زرقاء فاتحة للحاوية.</td></tr>
+    <tr><td><b>header</b> · <span class="en" dir="ltr">padding: 10px</span></td><td>مسافة داخلية حول محتوى الرأس.</td></tr>
+    <tr><td><b>header</b> · <span class="en" dir="ltr">color / background-color</span></td><td>لون النص أبيض، وخلفية الرأس زرقاء داكنة.</td></tr>
+    <tr><td><b>section</b> · <span class="en" dir="ltr">padding: 15px</span></td><td>مسافة داخلية حول محتوى القسم.</td></tr>
+    <tr><td><b>h2</b> · <span class="en" dir="ltr">padding-bottom: 10px</span></td><td>مسافة أسفل عنوان القسم.</td></tr>
+    <tr><td><b>h2</b> · <span class="en" dir="ltr">color: blue</span></td><td>لون عنوان القسم أزرق.</td></tr>
+    <tr><td><b>h2</b> · <span class="en" dir="ltr">border-bottom: 5px solid blue</span></td><td>خط أزرق أسفل عنوان القسم.</td></tr>
+    <tr><td><b>footer</b> · <span class="en" dir="ltr">padding: 5px 0</span></td><td>مسافة داخلية في التذييل.</td></tr>
+    <tr><td><b>footer</b> · <span class="en" dir="ltr">color / background-color</span></td><td>لون النص أبيض، وخلفية التذييل سوداء — مماثل لتنسيقات <b>header</b>.</td></tr>
+   </table>
+  </div>
+  <div class="note"><b>الملاحظة اللي بتقفل الدرس:</b> الحاوية <b>.container</b> عرضها ٨٠٪ و<b>margin: auto</b> بيوسّطها، فالنتيجة إن المحتوى كله في نص الصفحة، وفي النص مساحة مريحة على الجانبين.</div></div>
+
+  <div class="sec"><h2><span class="n">٧</span> تمارين الدرس <span class="pg">ص ٦٨–٧٧</span></h2>
+  <div class="ex">الدرس ده <b>مافيهوش صفحة أسئلة وتدريبات مطبوعة</b> زي باقي الدروس — آخره تقييم ذاتي (ص ٧٧). عشان كده أسئلة الوحدة دي في البنك <b>مبنية من نص الدرس نفسه</b>: من جدول الملفات، ومن الوسوم وشرحها، ومن كود CSS وخصائصه، وكل سؤال مكتوب جنبه رقم الصفحة اللي إجابته منها.</div></div>
+
+  <div class="nav">
+   <a href="u2l2.html">← الدرس ٢</a>
+   <a class="on" href="u2.html">الوحدة ٢</a>
+   <a href="u2l4.html">الدرس التالي · ٤ →</a>
+  </div>
+  <div class="foot">كل الكلام والمصطلحات من كتاب الوزارة: الكمبيوتر وتكنولوجيا المعلومات والاتصالات — الصف الثاني الإعدادي، الفصل الدراسي الأول ٢٠٢٦/٢٠٢٧، ص ٦٨–٧٧. الشرح بالمصري من عندنا.</div>
+ </div>
+</div></body></html>
